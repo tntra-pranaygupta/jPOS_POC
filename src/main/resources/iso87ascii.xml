@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<isopackager>
+    <isofield id="2" length="19" name="PAN" class="org.jpos.iso.IFA_LLNUM"/>
+    <isofield id="3" length="6" name="Processing Code" class="org.jpos.iso.IFA_NUMERIC"/>
+    <isofield id="4" length="12" name="Amount" class="org.jpos.iso.IFA_NUMERIC"/>
+    <isofield id="7" length="10" name="Transmission Date Time" class="org.jpos.iso.IFA_NUMERIC"/>
+    <isofield id="11" length="6" name="STAN" class="org.jpos.iso.IFA_NUMERIC"/>
+    <isofield id="37" length="12" name="RRN" class="org.jpos.iso.IFA_NUMERIC"/>
+    <isofield id="39" length="2" name="Response Code" class="org.jpos.iso.IFA_NUMERIC"/>
+    <isofield id="41" length="8" name="Terminal ID" class="org.jpos.iso.IFA_CHAR"/>
+    <isofield id="42" length="15" name="Merchant ID" class="org.jpos.iso.IFA_CHAR"/>
+    <isofield id="48" length="999" name="Additional Data" class="org.jpos.iso.IFA_LLLCHAR"/>
+    <isofield id="55" length="999" name="ICC Data" class="org.jpos.iso.IFA_LLLBINARY"/>
+</isopackager>
